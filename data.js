@@ -22018,7 +22018,7 @@ window.COLLECTION = {
     {
       "id": "album-1970",
       "title": "Альбом 1970",
-      "subtitle": "СССР · марки вне блоков — 207, почтовые блоки — 11",
+      "subtitle": "СССР · марки вне блоков — 213, почтовые блоки — 11",
       "period": "1970",
       "numberLabel": "№ RusPhil",
       "sourceUrl": "https://rusphil.com/stamprus/marks/1970/",
@@ -22031,7 +22031,7 @@ window.COLLECTION = {
           "original": "photo_2026-12-02_10-17-55.jpg"
         }
       ],
-      "photoCount": 29,
+      "photoCount": 30,
       "countLabel": "Марок, включая марки в блоках",
       "statsNote": "Марок в блоках — 15. Один повторный снимок исключён из подсчёта.",
       "itemLabel": "ШТ.",
@@ -26274,6 +26274,123 @@ window.COLLECTION = {
                 "kind": "block",
                 "groupTitle": "Цена целого блока",
                 "detail": "Фоновые линии наклонены относительно верхней границы рамки, признак типа II по RusPhil."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "page-30",
+          "title": "Решения июльского Пленума ЦК КПСС — в жизнь!",
+          "year": "1970",
+          "image": "media/1970/photo_2026-12-02_16-49-11.jpg",
+          "note": "Полная серия из трёх выпусков по 4 копейки в двух комплектах. Слева в каждом ряду марка без видимого гашения, справа — со штемпелем.",
+          "rows": [
+            [
+              "1-й ряд, слева",
+              "Механизация сельского хозяйства",
+              "4 коп.",
+              "3929",
+              "Без видимого гашения¹",
+              5,
+              5,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3929"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1970/#:~:text=3929",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "1-й ряд, справа",
+              "Механизация сельского хозяйства",
+              "4 коп.",
+              "3929",
+              "Гашёная",
+              1,
+              1,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3929"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1970/#:~:text=3929",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "2-й ряд, слева",
+              "Мелиорация",
+              "4 коп.",
+              "3928",
+              "Без видимого гашения¹",
+              5,
+              5,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3928"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1970/#:~:text=3928",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "2-й ряд, справа",
+              "Мелиорация",
+              "4 коп.",
+              "3928",
+              "Гашёная",
+              1,
+              1,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3928"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1970/#:~:text=3928",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "3-й ряд, слева",
+              "Животноводство",
+              "4 коп.",
+              "3930",
+              "Без видимого гашения¹",
+              5,
+              5,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3930"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1970/#:~:text=3930",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "3-й ряд, справа",
+              "Животноводство",
+              "4 коп.",
+              "3930",
+              "Гашёная",
+              1,
+              1,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3930"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1970/#:~:text=3930",
+                "sourceName": "RusPhil"
               }
             ]
           ]
@@ -31930,6 +32047,18 @@ window.COLLECTION = {
       "3864 II": [
         150,
         25
+      ],
+      "3929": [
+        5,
+        1
+      ],
+      "3928": [
+        5,
+        1
+      ],
+      "3930": [
+        5,
+        1
       ]
     }
   },
