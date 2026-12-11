@@ -1,5 +1,5 @@
 window.COLLECTION = {
-  "updated": "2 декабря 2026",
+  "updated": "11 декабря 2026",
   "albums": [
     {
       "id": "album-01",
@@ -26398,6 +26398,3188 @@ window.COLLECTION = {
       ]
     },
     {
+      "id": "album-1971",
+      "title": "Альбом 1971",
+      "subtitle": "СССР · марки вне блоков — 162, почтовые блоки — 2",
+      "period": "1971",
+      "numberLabel": "№ RusPhil",
+      "sourceUrl": "https://rusphil.com/stamprus/marks/1971/",
+      "checked": "2026-12-11",
+      "lot": null,
+      "duplicatePhotos": [],
+      "photoCount": 18,
+      "countLabel": "Предметов, включая марки в блоках",
+      "statsNote": "Марок в блоках — 8. Также учтена одна непочтовая марка ДОСААФ без оценки.",
+      "itemLabel": "ШТ.",
+      "unitWord": "шт.",
+      "pages": [
+        {
+          "id": "page-01",
+          "title": "Спартакиада, Грузинская ССР и XXIV съезд",
+          "year": "1971",
+          "image": "media/1971/photo_2026-12-11_14-02-08.jpg",
+          "note": "Состояние определено по лицевой стороне. Клей и разновидности бумаги требуют осмотра.",
+          "rows": [
+            [
+              "Ряд 1, поз. 1",
+              "Герб и флаг Грузинской ССР",
+              "4 коп.",
+              "3968",
+              "Без видимого гашения¹",
+              8,
+              8,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3968"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3968",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 1, поз. 2",
+              "Герб и флаг Грузинской ССР",
+              "4 коп.",
+              "3968",
+              "Без видимого гашения¹",
+              8,
+              8,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3968"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3968",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 1, поз. 3",
+              "Серп и молот",
+              "6 коп.",
+              "3967",
+              "Без видимого гашения¹",
+              30,
+              30,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3967"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3967",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 1",
+              "Баскетбол",
+              "10 коп.",
+              "4015",
+              "Без видимого гашения¹",
+              15,
+              15,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4015"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4015",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 2",
+              "Баскетбол",
+              "10 коп.",
+              "4015",
+              "Гашёная",
+              5,
+              5,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4015"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4015",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 3",
+              "Серп и молот",
+              "6 коп.",
+              "3967",
+              "Гашёная",
+              2,
+              2,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3967"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3967",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 1",
+              "Конный спорт",
+              "6 коп.",
+              "4014",
+              "Гашёная",
+              10,
+              10,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4014"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4014",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 2",
+              "Борьба",
+              "12 коп.",
+              "4016",
+              "Без видимого гашения¹",
+              25,
+              25,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4016"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4016",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 3",
+              "Метание диска",
+              "3 коп.",
+              "4012",
+              "Без видимого гашения¹",
+              15,
+              15,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4012"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4012",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 4, поз. 1",
+              "Конный спорт",
+              "6 коп.",
+              "4014",
+              "Без видимого гашения¹",
+              120,
+              120,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4014"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4014",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 4, поз. 2",
+              "Борьба",
+              "12 коп.",
+              "4016",
+              "Гашёная",
+              5,
+              5,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4016"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4016",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 4, поз. 3",
+              "Метание диска",
+              "3 коп.",
+              "4012",
+              "Гашёная",
+              5,
+              5,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4012"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4012",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 5, поз. 1",
+              "Стрельба из лука",
+              "4 коп.",
+              "4013",
+              "Гашёная",
+              5,
+              5,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4013"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4013",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 5, поз. 2",
+              "Стрельба из лука",
+              "4 коп.",
+              "4013",
+              "Без видимого гашения¹",
+              25,
+              25,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4013"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4013",
+                "sourceName": "RusPhil"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "page-02",
+          "title": "XXIV съезд и народные танцы",
+          "year": "1971",
+          "image": "media/1971/photo_2026-12-11_14-02-26.jpg",
+          "note": "Состояние определено по лицевой стороне. Клей и разновидности бумаги требуют осмотра.",
+          "rows": [
+            [
+              "Ряд 1, поз. 1",
+              "Барельеф В.И.Ленина",
+              "4 коп.",
+              "3966",
+              "Гашёная",
+              5,
+              5,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3966"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3966",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 1, поз. 2",
+              "Барельеф В.И.Ленина",
+              "4 коп.",
+              "3966",
+              "Без видимого гашения¹",
+              30,
+              30,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3966"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3966",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 1",
+              "Танец «На катке»",
+              "10 коп.",
+              "3983",
+              "Без видимого гашения¹",
+              20,
+              20,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3983"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3983",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 2",
+              "Танец «На катке»",
+              "10 коп.",
+              "3983",
+              "Гашёная",
+              4,
+              4,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3983"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3983",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 1",
+              "Украинский «Гопак»",
+              "10 коп.",
+              "3980",
+              "Без видимого гашения¹",
+              10,
+              10,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3980"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3980",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 2",
+              "Украинский «Гопак»",
+              "10 коп.",
+              "3980",
+              "Гашёная",
+              2,
+              2,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3980"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3980",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 4, поз. 1",
+              "Аджарский «Хоруми»",
+              "10 коп.",
+              "3981",
+              "Без видимого гашения¹",
+              10,
+              10,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3981"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3981",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 4, поз. 2",
+              "Аджарский «Хоруми»",
+              "10 коп.",
+              "3981",
+              "Гашёная",
+              2,
+              2,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3981"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3981",
+                "sourceName": "RusPhil"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "page-03",
+          "title": "Народные танцы, Ульяновск и Монголия",
+          "year": "1971",
+          "image": "media/1971/photo_2026-12-11_14-02-33.jpg",
+          "note": "Состояние определено по лицевой стороне. Клей и разновидности бумаги требуют осмотра.",
+          "rows": [
+            [
+              "Ряд 1, поз. 1",
+              "Цыганский танец",
+              "10 коп.",
+              "3982",
+              "Без видимого гашения¹",
+              10,
+              10,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3982"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3982",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 1, поз. 2",
+              "Цыганский танец",
+              "10 коп.",
+              "3982",
+              "Гашёная",
+              2,
+              2,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3982"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3982",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 1",
+              "Русский танец «Лето»",
+              "10 коп.",
+              "3979",
+              "Без видимого гашения¹",
+              10,
+              10,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3979"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3979",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 2",
+              "Русский танец «Лето»",
+              "10 коп.",
+              "3979",
+              "Гашёная",
+              2,
+              2,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3979"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3979",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 1",
+              "Здание Мемориала",
+              "4 коп.",
+              "3996",
+              "Без видимого гашения¹",
+              10,
+              10,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3996"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3996",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 2",
+              "Здание Мемориала",
+              "4 коп.",
+              "3996",
+              "Гашёная",
+              3,
+              3,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3996"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3996",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 4, поз. 1",
+              "Памятник Сухэ-Батору",
+              "6 коп.",
+              "4007",
+              "Без видимого гашения¹",
+              10,
+              10,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4007"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4007",
+                "sourceName": "RusPhil"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "page-04",
+          "title": "Феодосия, автономные республики и конгрессы",
+          "year": "1971",
+          "image": "media/1971/photo_2026-12-11_14-02-37.jpg",
+          "note": "Состояние определено по лицевой стороне. Клей и разновидности бумаги требуют осмотра.",
+          "rows": [
+            [
+              "Ряд 1, поз. 1",
+              "Древняя башня Генуэзской крепости",
+              "10 коп.",
+              "3974",
+              "Гашёная",
+              3,
+              3,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3974"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3974",
+                "sourceName": "RusPhil",
+                "detail": "На марке 10 коп. В таблице RusPhil указан номинал 12 коп."
+              }
+            ],
+            [
+              "Ряд 1, поз. 2",
+              "Древняя башня Генуэзской крепости",
+              "10 коп.",
+              "3974",
+              "Без видимого гашения¹",
+              10,
+              10,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3974"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3974",
+                "sourceName": "RusPhil",
+                "detail": "На марке 10 коп. В таблице RusPhil указан номинал 12 коп."
+              }
+            ],
+            [
+              "Ряд 2, поз. 1",
+              "Экипаж бомбардировщика",
+              "4 коп.",
+              "3976",
+              "Без видимого гашения¹",
+              12,
+              12,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3976"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3976",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 2",
+              "Экипаж бомбардировщика",
+              "4 коп.",
+              "3976",
+              "Гашёная",
+              3,
+              3,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3976"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3976",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 1",
+              "Аджарская АССР",
+              "4 коп.",
+              "3971",
+              "Без видимого гашения¹",
+              12,
+              12,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3971"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3971",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 2",
+              "Аджарская АССР",
+              "4 коп.",
+              "3971",
+              "Гашёная",
+              2,
+              2,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3971"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3971",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 4, поз. 1",
+              "Нефтяная вышка на фоне земного шара",
+              "6 коп.",
+              "4004",
+              "Без видимого гашения¹",
+              10,
+              10,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4004"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4004",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 4, поз. 2",
+              "Нефтяная вышка на фоне земного шара",
+              "6 коп.",
+              "4004",
+              "Гашёная",
+              1,
+              1,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4004"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4004",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 5, поз. 1",
+              "Кабардино-Балкарская АССР",
+              "4 коп.",
+              "3973",
+              "Без видимого гашения¹",
+              12,
+              12,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3973"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3973",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 5, поз. 2",
+              "Кабардино-Балкарская АССР",
+              "4 коп.",
+              "3973",
+              "Гашёная",
+              2,
+              2,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3973"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3973",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 6, поз. 1",
+              "Эмблема Конгресса",
+              "6 коп.",
+              "4006",
+              "Без видимого гашения¹",
+              10,
+              10,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4006"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4006",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 6, поз. 2",
+              "Эмблема Конгресса",
+              "6 коп.",
+              "4006",
+              "Гашёная",
+              3,
+              3,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4006"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4006",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 7, поз. 1",
+              "Орден Октябрьской революции",
+              "4 коп.",
+              "4061",
+              "Без видимого гашения¹",
+              15,
+              15,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4061"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4061",
+                "sourceName": "RusPhil"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "page-05",
+          "title": "Госплан, портреты и Парижская коммуна",
+          "year": "1971",
+          "image": "media/1971/photo_2026-12-11_14-02-43.jpg",
+          "note": "Состояние определено по лицевой стороне. Клей и разновидности бумаги требуют осмотра.",
+          "rows": [
+            [
+              "Ряд 1, поз. 1",
+              "Щит с юбилейным текстом",
+              "6 коп.",
+              "3978",
+              "Без видимого гашения¹",
+              6,
+              6,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3978"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3978",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 1, поз. 2",
+              "Щит с юбилейным текстом",
+              "6 коп.",
+              "3978",
+              "Гашёная",
+              3,
+              3,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3978"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3978",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 1, поз. 3",
+              "Н.Власов",
+              "4 коп.",
+              "3977",
+              "Гашёная",
+              3,
+              3,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3977"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3977",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 1, поз. 4",
+              "Н.Власов",
+              "4 коп.",
+              "3977",
+              "Без видимого гашения¹",
+              12,
+              12,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3977"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3977",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 1",
+              "Леся Украинка",
+              "4 коп.",
+              "3984",
+              "Без видимого гашения¹",
+              15,
+              15,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3984"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3984",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 2",
+              "Леся Украинка",
+              "4 коп.",
+              "3984",
+              "Гашёная",
+              3,
+              3,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3984"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3984",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 3",
+              "Хафиз Ширази",
+              "4 коп.",
+              "3997",
+              "Гашёная",
+              3,
+              3,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3997"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3997",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 4",
+              "Хафиз Ширази",
+              "4 коп.",
+              "3997",
+              "Без видимого гашения¹",
+              8,
+              8,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3997"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3997",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 1",
+              "Дворец культуры «Украина»",
+              "4 коп.",
+              "3975",
+              "Без видимого гашения¹",
+              10,
+              10,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3975"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3975",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 2",
+              "Дворец культуры «Украина»",
+              "4 коп.",
+              "3975",
+              "Гашёная",
+              3,
+              3,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3975"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3975",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 3",
+              "На баррикадах Парижа",
+              "6 коп.",
+              "3991",
+              "Без видимого гашения¹",
+              8,
+              8,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3991"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3991",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 4",
+              "На баррикадах Парижа",
+              "6 коп.",
+              "3991",
+              "Гашёная",
+              3,
+              3,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3991"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3991",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 4, поз. 1",
+              "Памятник защитникам города",
+              "4 коп.",
+              "4008",
+              "Без видимого гашения¹",
+              10,
+              10,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4008"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4008",
+                "sourceName": "RusPhil"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "page-06",
+          "title": "Студенты, космос и портреты",
+          "year": "1971",
+          "image": "media/1971/photo_2026-12-11_14-02-47.jpg",
+          "note": "Состояние определено по лицевой стороне. Клей и разновидности бумаги требуют осмотра.",
+          "rows": [
+            [
+              "Ряд 1, поз. 1",
+              "Студенты разных национальностей",
+              "6 коп.",
+              "4029",
+              "Без видимого гашения¹",
+              10,
+              10,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4029"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4029",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 1, поз. 2",
+              "Тюлень-крылатка",
+              "14 коп.",
+              "4041",
+              "Без видимого гашения¹",
+              30,
+              30,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4041"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4041",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 1, поз. 3",
+              "Комсомольский значок на фоне флага Казахской ССР",
+              "4 коп.",
+              "4017",
+              "Без видимого гашения¹",
+              40,
+              40,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4017"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4017",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 1",
+              "Студенты разных национальностей",
+              "6 коп.",
+              "4029",
+              "Гашёная",
+              1,
+              1,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4029"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4029",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 2",
+              "Луна-17 на Луне",
+              "10 коп.",
+              "3986",
+              "Без видимого гашения¹",
+              40,
+              40,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3986"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3986",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 3",
+              "Комсомольский значок на фоне флага Казахской ССР",
+              "4 коп.",
+              "4017",
+              "Гашёная",
+              5,
+              5,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4017"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4017",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 1",
+              "Лунный пейзаж",
+              "12 коп.",
+              "3988",
+              "Без видимого гашения¹",
+              10,
+              10,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3988"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3988",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 2",
+              "Центр космической связи",
+              "12 коп.",
+              "3987",
+              "Без видимого гашения¹",
+              10,
+              10,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3987"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3987",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 4, поз. 1",
+              "Луноход-1 на Луне",
+              "16 коп.",
+              "3989",
+              "Без видимого гашения¹",
+              10,
+              10,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3989"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3989",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 4, поз. 2",
+              "Система «Орбита»",
+              "12 коп.",
+              "3993",
+              "Без видимого гашения¹",
+              12,
+              12,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3993"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3993",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 4, поз. 3",
+              "Медаль имени Ю.Гагарина",
+              "10 коп.",
+              "3992",
+              "Без видимого гашения¹",
+              12,
+              12,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3992"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3992",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 5, поз. 1",
+              "З.Палиашвили",
+              "4 коп.",
+              "4036",
+              "Без видимого гашения¹",
+              10,
+              10,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4036"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4036",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 5, поз. 2",
+              "З.Палиашвили",
+              "4 коп.",
+              "4036",
+              "Гашёная",
+              2,
+              2,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4036"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4036",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 5, поз. 3",
+              "А.Богомолец",
+              "4 коп.",
+              "4003",
+              "Гашёная",
+              3,
+              3,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4003"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4003",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 5, поз. 4",
+              "А.Богомолец",
+              "4 коп.",
+              "4003",
+              "Без видимого гашения¹",
+              15,
+              15,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4003"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4003",
+                "sourceName": "RusPhil"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "page-07",
+          "title": "«Луна-17» и День космонавтики",
+          "year": "1971",
+          "image": "media/1971/photo_2026-12-11_14-02-55.jpg",
+          "note": "Состояние определено по лицевой стороне. Клей и разновидности бумаги требуют осмотра.",
+          "rows": [
+            [
+              "Ряд 1, поз. 1",
+              "Луноход-1 на Луне",
+              "16 коп.",
+              "3989",
+              "Гашёная",
+              2,
+              2,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3989"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3989",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 1, поз. 2",
+              "Система «Орбита»",
+              "12 коп.",
+              "3993",
+              "Гашёная",
+              3,
+              3,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3993"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3993",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 1, поз. 3",
+              "Медаль имени Ю.Гагарина",
+              "10 коп.",
+              "3992",
+              "Гашёная",
+              3,
+              3,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3992"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3992",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 1",
+              "Лунный пейзаж",
+              "12 коп.",
+              "3988",
+              "Гашёная",
+              2,
+              2,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3988"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3988",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 2",
+              "Луна-17 на Луне",
+              "10 коп.",
+              "3986",
+              "Гашёная",
+              5,
+              5,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3986"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3986",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 3",
+              "Центр космической связи",
+              "12 коп.",
+              "3987",
+              "Гашёная",
+              2,
+              2,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3987"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3987",
+                "sourceName": "RusPhil"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "page-08",
+          "title": "Космические блоки, Горький и Донбасс",
+          "year": "1971",
+          "image": "media/1971/photo_2026-12-11_14-02-58.jpg",
+          "note": "Состояние определено по лицевой стороне. Клей и разновидности бумаги требуют осмотра.",
+          "rows": [
+            [
+              "Ряд 1, поз. 1",
+              "«Луна-17»",
+              "50 коп.",
+              "3990",
+              "Без видимого гашения¹",
+              120,
+              120,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3990"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3990",
+                "sourceName": "RusPhil",
+                "quantity": 4,
+                "kind": "block",
+                "groupTitle": "Цена целого блока из 4 марок"
+              }
+            ],
+            [
+              "Ряд 1, поз. 2",
+              "Памятник Максиму Горькому",
+              "4 коп.",
+              "4044",
+              "Гашёная",
+              1,
+              1,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4044"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4044",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 1",
+              "День космонавтики. 10 лет полёту Юрия Гагарина",
+              "50 коп.",
+              "3994",
+              "Без видимого гашения¹",
+              60,
+              150,
+              "check",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3994",
+                  "3994-B"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3994",
+                "sourceName": "RusPhil",
+                "quantity": 4,
+                "kind": "block",
+                "groupTitle": "Цена целого блока из 4 марок",
+                "detail": "Разновидность бумаги проверяется в УФ. Диапазон учитывает оба варианта."
+              }
+            ],
+            [
+              "Ряд 2, поз. 2",
+              "Почетный знак «Шахтерская слава»",
+              "4 коп.",
+              "4042",
+              "Гашёная",
+              2,
+              2,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4042"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4042",
+                "sourceName": "RusPhil"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "page-09",
+          "title": "Гидрометеослужба, борьба и театр",
+          "year": "1971",
+          "image": "media/1971/photo_2026-12-11_14-03-09.jpg",
+          "note": "Состояние определено по лицевой стороне. Клей и разновидности бумаги требуют осмотра.",
+          "rows": [
+            [
+              "Ряд 1, поз. 1",
+              "Карта погоды",
+              "10 коп.",
+              "4011",
+              "Гашёная",
+              1,
+              1,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4011"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4011",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 1, поз. 2",
+              "Момент игры",
+              "6 коп.",
+              "4079",
+              "Без видимого гашения¹",
+              12,
+              12,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4079"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4079",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 1",
+              "Карта Антарктиды",
+              "6 коп.",
+              "4010",
+              "Без видимого гашения¹",
+              6,
+              6,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4010"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4010",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 2",
+              "Эрнст Берзниек-Упит",
+              "4 коп.",
+              "3985",
+              "Без видимого гашения¹",
+              12,
+              12,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3985"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3985",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 3",
+              "Эрнст Берзниек-Упит",
+              "4 коп.",
+              "3985",
+              "Гашёная",
+              2,
+              2,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3985"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3985",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 1",
+              "Е.Вахтангов",
+              "10 коп.",
+              "4063",
+              "Без видимого гашения¹",
+              7,
+              7,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4063"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4063",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 2",
+              "Р.Н.Симонов",
+              "10 коп.",
+              "4064",
+              "Гашёная",
+              3,
+              3,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4064"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4064",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 4, поз. 1",
+              "В.В.Щукин",
+              "10 коп.",
+              "4062",
+              "Гашёная",
+              3,
+              3,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4062"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4062",
+                "sourceName": "RusPhil"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "page-10",
+          "title": "Автомобили, Воровский и пчеловодство",
+          "year": "1971",
+          "image": "media/1971/photo_2026-12-11_14-03-13.jpg",
+          "note": "Состояние определено по лицевой стороне. Клей и разновидности бумаги требуют осмотра.",
+          "rows": [
+            [
+              "Ряд 1, поз. 1, верхний треугольник",
+              "ГАЗ-24 «Волга»",
+              "10 коп.",
+              "4002",
+              "Гашёная",
+              10,
+              10,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4002"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4002",
+                "sourceName": "RusPhil",
+                "detail": "Две самостоятельные марки с номиналом. Цена указана за один экземпляр."
+              }
+            ],
+            [
+              "Ряд 1, поз. 1, нижний треугольник",
+              "ГАЗ-24 «Волга»",
+              "10 коп.",
+              "4002",
+              "Гашёная",
+              10,
+              10,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4002"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4002",
+                "sourceName": "RusPhil",
+                "detail": "Две самостоятельные марки с номиналом. Цена указана за один экземпляр."
+              }
+            ],
+            [
+              "Ряд 1, поз. 2",
+              "В.Воровский",
+              "4 коп.",
+              "4052",
+              "Гашёная",
+              1,
+              1,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4052"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4052",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 1, поз. 3, верхний треугольник",
+              "ГАЗ-24 «Волга»",
+              "10 коп.",
+              "4002",
+              "Без видимого гашения¹",
+              70,
+              70,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4002"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4002",
+                "sourceName": "RusPhil",
+                "detail": "Две самостоятельные марки с номиналом. Цена указана за один экземпляр."
+              }
+            ],
+            [
+              "Ряд 1, поз. 3, нижний треугольник",
+              "ГАЗ-24 «Волга»",
+              "10 коп.",
+              "4002",
+              "Без видимого гашения¹",
+              70,
+              70,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4002"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4002",
+                "sourceName": "RusPhil",
+                "detail": "Две самостоятельные марки с номиналом. Цена указана за один экземпляр."
+              }
+            ],
+            [
+              "Ряд 2, поз. 1, верхний треугольник",
+              "Запорожец ЗАЗ-968",
+              "4 коп.",
+              "4001",
+              "Гашёная",
+              6,
+              6,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4001"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4001",
+                "sourceName": "RusPhil",
+                "detail": "Две самостоятельные марки с номиналом. Цена указана за один экземпляр."
+              }
+            ],
+            [
+              "Ряд 2, поз. 1, нижний треугольник",
+              "Запорожец ЗАЗ-968",
+              "4 коп.",
+              "4001",
+              "Гашёная",
+              6,
+              6,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4001"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4001",
+                "sourceName": "RusPhil",
+                "detail": "Две самостоятельные марки с номиналом. Цена указана за один экземпляр."
+              }
+            ],
+            [
+              "Ряд 2, поз. 2",
+              "Пчела на цветке яблони",
+              "6 коп.",
+              "3995",
+              "Гашёная",
+              10,
+              10,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3995"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3995",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 3, верхний треугольник",
+              "Запорожец ЗАЗ-968",
+              "4 коп.",
+              "4001",
+              "Без видимого гашения¹",
+              20,
+              20,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4001"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4001",
+                "sourceName": "RusPhil",
+                "detail": "Две самостоятельные марки с номиналом. Цена указана за один экземпляр."
+              }
+            ],
+            [
+              "Ряд 2, поз. 3, нижний треугольник",
+              "Запорожец ЗАЗ-968",
+              "4 коп.",
+              "4001",
+              "Без видимого гашения¹",
+              20,
+              20,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4001"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4001",
+                "sourceName": "RusPhil",
+                "detail": "Две самостоятельные марки с номиналом. Цена указана за один экземпляр."
+              }
+            ],
+            [
+              "Ряд 3, поз. 1, верхний треугольник",
+              "БелАЗ-540",
+              "3 коп.",
+              "3999",
+              "Гашёная",
+              5,
+              5,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3999"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3999",
+                "sourceName": "RusPhil",
+                "detail": "Две самостоятельные марки с номиналом. Цена указана за один экземпляр."
+              }
+            ],
+            [
+              "Ряд 3, поз. 1, нижний треугольник",
+              "БелАЗ-540",
+              "3 коп.",
+              "3999",
+              "Гашёная",
+              5,
+              5,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3999"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3999",
+                "sourceName": "RusPhil",
+                "detail": "Две самостоятельные марки с номиналом. Цена указана за один экземпляр."
+              }
+            ],
+            [
+              "Ряд 3, поз. 2",
+              "Пчела на цветке яблони",
+              "6 коп.",
+              "3995",
+              "Без видимого гашения¹",
+              40,
+              40,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3995"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3995",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 3, верхний треугольник",
+              "БелАЗ-540",
+              "3 коп.",
+              "3999",
+              "Без видимого гашения¹",
+              20,
+              20,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3999"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3999",
+                "sourceName": "RusPhil",
+                "detail": "Две самостоятельные марки с номиналом. Цена указана за один экземпляр."
+              }
+            ],
+            [
+              "Ряд 3, поз. 3, нижний треугольник",
+              "БелАЗ-540",
+              "3 коп.",
+              "3999",
+              "Без видимого гашения¹",
+              20,
+              20,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3999"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3999",
+                "sourceName": "RusPhil",
+                "detail": "Две самостоятельные марки с номиналом. Цена указана за один экземпляр."
+              }
+            ],
+            [
+              "Ряд 4, поз. 1",
+              "Почтовый рожок в звезде на фоне писем",
+              "4 коп.",
+              "4028",
+              "Гашёная",
+              2,
+              2,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4028"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4028",
+                "sourceName": "RusPhil"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "page-11",
+          "title": "Геодезия и геофизика",
+          "year": "1971",
+          "image": "media/1971/photo_2026-12-11_14-03-20.jpg",
+          "note": "Состояние определено по лицевой стороне. Клей и разновидности бумаги требуют осмотра.",
+          "rows": [
+            [
+              "Ряд 1, поз. 1",
+              "Геофизический спутник",
+              "6 коп.",
+              "4005",
+              "Без видимого гашения¹",
+              12,
+              12,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4005"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4005",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 1, поз. 2",
+              "Геофизический спутник",
+              "6 коп.",
+              "4005",
+              "Гашёная",
+              3,
+              3,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4005"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4005",
+                "sourceName": "RusPhil"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "page-12",
+          "title": "Автомобили, зимний спорт и экипаж «Союза-11»",
+          "year": "1971",
+          "image": "media/1971/photo_2026-12-11_14-03-23.jpg",
+          "note": "Состояние определено по лицевой стороне. Клей и разновидности бумаги требуют осмотра.",
+          "rows": [
+            [
+              "Ряд 1, поз. 1, верхний треугольник",
+              "ГАЗ-66",
+              "2 коп.",
+              "3998",
+              "Без видимого гашения¹",
+              20,
+              20,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3998"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3998",
+                "sourceName": "RusPhil",
+                "detail": "Две самостоятельные марки с номиналом. Цена указана за один экземпляр."
+              }
+            ],
+            [
+              "Ряд 1, поз. 1, нижний треугольник",
+              "ГАЗ-66",
+              "2 коп.",
+              "3998",
+              "Без видимого гашения¹",
+              20,
+              20,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3998"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3998",
+                "sourceName": "RusPhil",
+                "detail": "Две самостоятельные марки с номиналом. Цена указана за один экземпляр."
+              }
+            ],
+            [
+              "Ряд 1, поз. 2, верхний треугольник",
+              "ГАЗ-66",
+              "2 коп.",
+              "3998",
+              "Гашёная",
+              5,
+              5,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3998"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3998",
+                "sourceName": "RusPhil",
+                "detail": "Две самостоятельные марки с номиналом. Цена указана за один экземпляр."
+              }
+            ],
+            [
+              "Ряд 1, поз. 2, нижний треугольник",
+              "ГАЗ-66",
+              "2 коп.",
+              "3998",
+              "Гашёная",
+              5,
+              5,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3998"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3998",
+                "sourceName": "RusPhil",
+                "detail": "Две самостоятельные марки с номиналом. Цена указана за один экземпляр."
+              }
+            ],
+            [
+              "Ряд 2, поз. 1, верхний треугольник",
+              "Москвич-412",
+              "4 коп.",
+              "4000",
+              "Без видимого гашения¹",
+              30,
+              30,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4000"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4000",
+                "sourceName": "RusPhil",
+                "detail": "Две самостоятельные марки с номиналом. Цена указана за один экземпляр."
+              }
+            ],
+            [
+              "Ряд 2, поз. 1, нижний треугольник",
+              "Москвич-412",
+              "4 коп.",
+              "4000",
+              "Без видимого гашения¹",
+              30,
+              30,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4000"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4000",
+                "sourceName": "RusPhil",
+                "detail": "Две самостоятельные марки с номиналом. Цена указана за один экземпляр."
+              }
+            ],
+            [
+              "Ряд 2, поз. 2, верхний треугольник",
+              "Москвич-412",
+              "4 коп.",
+              "4000",
+              "Гашёная",
+              6,
+              6,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4000"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4000",
+                "sourceName": "RusPhil",
+                "detail": "Две самостоятельные марки с номиналом. Цена указана за один экземпляр."
+              }
+            ],
+            [
+              "Ряд 2, поз. 2, нижний треугольник",
+              "Москвич-412",
+              "4 коп.",
+              "4000",
+              "Гашёная",
+              6,
+              6,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4000"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4000",
+                "sourceName": "RusPhil",
+                "detail": "Две самостоятельные марки с номиналом. Цена указана за один экземпляр."
+              }
+            ],
+            [
+              "Ряд 3, поз. 1",
+              "Коньки",
+              "4 коп.",
+              "3954",
+              "Гашёная",
+              2,
+              2,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3954"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1970/#:~:text=3954",
+                "sourceName": "RusPhil",
+                "detail": "Выпуск 1970 года, находится в альбоме 1971."
+              }
+            ],
+            [
+              "Ряд 3, поз. 2",
+              "Лыжи",
+              "10 коп.",
+              "3955",
+              "Гашёная",
+              2,
+              2,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3955"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1970/#:~:text=3955",
+                "sourceName": "RusPhil",
+                "detail": "Выпуск 1970 года, находится в альбоме 1971."
+              }
+            ],
+            [
+              "Ряд 4, поз. 1",
+              "Летчики-космонавты Г.Добровольский, В.Волков, В.Пацаев",
+              "4 коп.",
+              "4060",
+              "Гашёная",
+              3,
+              3,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4060"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4060",
+                "sourceName": "RusPhil"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "page-13",
+          "title": "Русская живопись",
+          "year": "1971",
+          "image": "media/1971/photo_2026-12-11_14-03-29.jpg",
+          "note": "Состояние определено по лицевой стороне. Клей и разновидности бумаги требуют осмотра.",
+          "rows": [
+            [
+              "Ряд 1, поз. 1",
+              "А.К.Саврасов. Проселок",
+              "16 коп.",
+              "4057",
+              "Гашёная",
+              3,
+              3,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4057"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4057",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 1, поз. 2",
+              "Н.Ф.Ярошенко. Курсистка",
+              "4 коп.",
+              "4054",
+              "Гашёная",
+              2,
+              2,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4054"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4054",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 1",
+              "Н.А.Касаткин. Шахтерка",
+              "6 коп.",
+              "4055",
+              "Гашёная",
+              2,
+              2,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4055"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4055",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 2",
+              "В.Е.Маковский. Свидание",
+              "2 коп.",
+              "4053",
+              "Гашёная",
+              2,
+              2,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4053"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4053",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 1",
+              "Г.Г.Мясоедов. Косцы",
+              "10 коп.",
+              "4056",
+              "Гашёная",
+              3,
+              3,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4056"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4056",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 4, поз. 1",
+              "И.И.Шишкин. Сосновый бор.",
+              "20 коп.",
+              "4058",
+              "Гашёная",
+              5,
+              5,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4058"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4058",
+                "sourceName": "RusPhil"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "page-14",
+          "title": "Эрмитаж, Некрасов и Достоевский",
+          "year": "1971",
+          "image": "media/1971/photo_2026-12-11_14-03-33.jpg",
+          "note": "Состояние определено по лицевой стороне. Клей и разновидности бумаги требуют осмотра.",
+          "rows": [
+            [
+              "Ряд 1, поз. 1",
+              "Никола Пуссен. Танкред и Эрминия",
+              "14 коп.",
+              "4022",
+              "Без видимого гашения¹",
+              15,
+              15,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4022"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4022",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 1",
+              "Мурильо. Девочка - продавщица фруктов",
+              "16 коп.",
+              "4023",
+              "Без видимого гашения¹",
+              15,
+              15,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4023"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4023",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 2",
+              "Пабло Пикассо. Девочка на шаре",
+              "20 коп.",
+              "4024",
+              "Гашёная",
+              5,
+              5,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4024"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4024",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 1",
+              "Н.Некрасов по картине И.Крамского",
+              "4 коп.",
+              "4026",
+              "Гашёная",
+              2,
+              2,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4026"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4026",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 2",
+              "Ф.Достоевский по картине В.Перова",
+              "10 коп.",
+              "4027",
+              "Без видимого гашения¹",
+              15,
+              15,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4027"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4027",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 3",
+              "Ф.Достоевский по картине В.Перова",
+              "10 коп.",
+              "4027",
+              "Гашёная",
+              3,
+              3,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4027"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4027",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 4, поз. 1",
+              "Н.Некрасов по картине И.Крамского",
+              "4 коп.",
+              "4026",
+              "Без видимого гашения¹",
+              15,
+              15,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4026"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4026",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 4, поз. 2",
+              "Франс Гальс. Портрет молодого человека с перчаткой",
+              "12 коп.",
+              "4021",
+              "Без видимого гашения¹",
+              15,
+              15,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4021"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4021",
+                "sourceName": "RusPhil"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "page-15",
+          "title": "Кремли и крепости",
+          "year": "1971",
+          "image": "media/1971/photo_2026-12-11_14-03-41.jpg",
+          "note": "Состояние определено по лицевой стороне. Клей и разновидности бумаги требуют осмотра.",
+          "rows": [
+            [
+              "Ряд 1, поз. 1",
+              "Нижегородский Кремль",
+              "16 коп.",
+              "4034",
+              "Без видимого гашения¹",
+              15,
+              15,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4034"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4034",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 1, поз. 2",
+              "Псковский Кремль",
+              "3 коп.",
+              "4030",
+              "Гашёная",
+              3,
+              3,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4030"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4030",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 1, поз. 3",
+              "Смоленская крепость",
+              "6 коп.",
+              "4032",
+              "Гашёная",
+              3,
+              3,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4032"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4032",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 1",
+              "Нижегородский Кремль",
+              "16 коп.",
+              "4034",
+              "Гашёная",
+              5,
+              5,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4034"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4034",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 1",
+              "Коломенский Кремль",
+              "10 коп.",
+              "4033",
+              "Гашёная",
+              5,
+              5,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4033"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4033",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 2",
+              "Новгородский Кремль",
+              "4 коп.",
+              "4031",
+              "Гашёная",
+              3,
+              3,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4031"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4031",
+                "sourceName": "RusPhil"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "page-16",
+          "title": "История русского флота",
+          "year": "1971",
+          "image": "media/1971/photo_2026-12-11_14-03-44.jpg",
+          "note": "Состояние определено по лицевой стороне. Клей и разновидности бумаги требуют осмотра.",
+          "rows": [
+            [
+              "Ряд 1, поз. 1",
+              "Пароходо-фрегат «Владимир»",
+              "16 коп.",
+              "4078",
+              "Без видимого гашения¹",
+              30,
+              30,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4078"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4078",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 1, поз. 2",
+              "Пароходо-фрегат «Владимир»",
+              "16 коп.",
+              "4078",
+              "Гашёная",
+              5,
+              5,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4078"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4078",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 1",
+              "Ботик Петра I",
+              "1 коп.",
+              "4074",
+              "Без видимого гашения¹",
+              120,
+              120,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4074"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4074",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 2",
+              "Ботик Петра I",
+              "1 коп.",
+              "4074",
+              "Гашёная",
+              10,
+              10,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4074"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4074",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 1",
+              "Парусник «Орел»",
+              "4 коп.",
+              "4075",
+              "Без видимого гашения¹",
+              20,
+              20,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4075"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4075",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 2",
+              "Линейный корабль «Полтава»",
+              "10 коп.",
+              "4076",
+              "Без видимого гашения¹",
+              20,
+              20,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4076"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4076",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 3",
+              "Линейный парусник «Ингерманланд»",
+              "12 коп.",
+              "4077",
+              "Гашёная",
+              5,
+              5,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4077"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4077",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 4, поз. 1",
+              "Парусник «Орел»",
+              "4 коп.",
+              "4075",
+              "Гашёная",
+              5,
+              5,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4075"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4075",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 4, поз. 2",
+              "Линейный корабль «Полтава»",
+              "10 коп.",
+              "4076",
+              "Гашёная",
+              5,
+              5,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4076"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4076",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 4, поз. 3",
+              "Линейный парусник «Ингерманланд»",
+              "12 коп.",
+              "4077",
+              "Без видимого гашения¹",
+              20,
+              20,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "4077"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4077",
+                "sourceName": "RusPhil"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "page-17",
+          "title": "Автономные республики, Спендиаров, Фадеев и ДОСААФ",
+          "year": "1971",
+          "image": "media/1971/photo_2026-12-11_14-03-52.jpg",
+          "note": "Состояние определено по лицевой стороне. Клей и разновидности бумаги требуют осмотра.",
+          "rows": [
+            [
+              "Ряд 1, поз. 1",
+              "Абхазская ССР",
+              "4 коп.",
+              "3970",
+              "Без видимого гашения¹",
+              12,
+              12,
+              "high",
+              {
+                "basis": "mint",
+                "variants": [
+                  "3970"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3970",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 1, поз. 2",
+              "Аджарская АССР",
+              "4 коп.",
+              "3971",
+              "Гашёная",
+              2,
+              2,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3971"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3971",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 1, поз. 3",
+              "А.Спендиаров",
+              "4 коп.",
+              "4025",
+              "Гашёная",
+              10,
+              10,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4025"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4025",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 1",
+              "Коми АССР",
+              "4 коп.",
+              "3972",
+              "Гашёная",
+              2,
+              2,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3972"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3972",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 1",
+              "Кабардино-Балкарская АССР",
+              "4 коп.",
+              "3973",
+              "Гашёная",
+              2,
+              2,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "3973"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=3973",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 2",
+              "А.Фадеев",
+              "4 коп.",
+              "4067",
+              "Гашёная",
+              1,
+              1,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4067"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4067",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 3",
+              "Членская марка ДОСААФ, 1971",
+              "30 коп. (взнос)",
+              "ДОСААФ",
+              "Без видимого гашения¹",
+              null,
+              null,
+              "check",
+              {
+                "basis": "mint",
+                "variants": [],
+                "url": "https://rusphil.com/stamprus/marks/1971/",
+                "sourceName": "RusPhil",
+                "kind": "label",
+                "reason": "Непочтовая марка. Каталожная цена не установлена."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "page-18",
+          "title": "Решения XXIV съезда и Алмазный фонд",
+          "year": "1971",
+          "image": "media/1971/photo_2026-12-11_14-03-55.jpg",
+          "note": "Состояние определено по лицевой стороне. Клей и разновидности бумаги требуют осмотра.",
+          "rows": [
+            [
+              "Ряд 1, поз. 1",
+              "Брошь «Роза»",
+              "20 коп.",
+              "4072",
+              "Гашёная",
+              2,
+              2,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4072"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4072",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 1, поз. 2",
+              "Брошь с сапфиром, XIX век",
+              "10 коп.",
+              "4070",
+              "Гашёная",
+              2,
+              2,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4070"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4070",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 1, поз. 3",
+              "Алмаз Шах. XVI век",
+              "10 коп.",
+              "4069",
+              "Гашёная",
+              2,
+              2,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4069"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4069",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 1",
+              "Машиностроительный завод",
+              "4 коп.",
+              "4050",
+              "Гашёная",
+              1,
+              1,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4050"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4050",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 2, поз. 2",
+              "Кулон с жемчужиной",
+              "30 коп.",
+              "4073",
+              "Гашёная",
+              3,
+              3,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4073"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4073",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 3, поз. 1",
+              "Современные сельскохозяйственные машины",
+              "4 коп.",
+              "4049",
+              "Гашёная",
+              1,
+              1,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4049"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4049",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 4, поз. 1",
+              "Современный город",
+              "4 коп.",
+              "4047",
+              "Гашёная",
+              1,
+              1,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4047"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4047",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 4, поз. 2",
+              "Букет нарциссов.",
+              "10 коп.",
+              "4068",
+              "Гашёная",
+              2,
+              2,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4068"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4068",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 5, поз. 1",
+              "Металлургический завод",
+              "4 коп.",
+              "4048",
+              "Гашёная",
+              1,
+              1,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4048"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4048",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 6, поз. 1",
+              "Шествие трудящихся",
+              "4 коп.",
+              "4046",
+              "Гашёная",
+              1,
+              1,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4046"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4046",
+                "sourceName": "RusPhil"
+              }
+            ],
+            [
+              "Ряд 6, поз. 2",
+              "Кулон с аметистом",
+              "20 коп.",
+              "4071",
+              "Гашёная",
+              2,
+              2,
+              "high",
+              {
+                "basis": "used",
+                "variants": [
+                  "4071"
+                ],
+                "url": "https://rusphil.com/stamprus/marks/1971/#:~:text=4071",
+                "sourceName": "RusPhil"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
       "id": "foreign",
       "title": "Иностранные марки",
       "subtitle": "Китай · Япония · КНДР · 3 фотографии",
@@ -32059,6 +35241,402 @@ window.COLLECTION = {
       "3930": [
         5,
         1
+      ],
+      "3968": [
+        8,
+        3
+      ],
+      "3967": [
+        30,
+        2
+      ],
+      "4015": [
+        15,
+        5
+      ],
+      "4014": [
+        120,
+        10
+      ],
+      "4016": [
+        25,
+        5
+      ],
+      "4012": [
+        15,
+        5
+      ],
+      "4013": [
+        25,
+        5
+      ],
+      "3966": [
+        30,
+        5
+      ],
+      "3983": [
+        20,
+        4
+      ],
+      "3980": [
+        10,
+        2
+      ],
+      "3981": [
+        10,
+        2
+      ],
+      "3982": [
+        10,
+        2
+      ],
+      "3979": [
+        10,
+        2
+      ],
+      "3996": [
+        10,
+        3
+      ],
+      "4007": [
+        10,
+        3
+      ],
+      "3974": [
+        10,
+        3
+      ],
+      "3976": [
+        12,
+        3
+      ],
+      "3971": [
+        12,
+        2
+      ],
+      "4004": [
+        10,
+        1
+      ],
+      "3973": [
+        12,
+        2
+      ],
+      "4006": [
+        10,
+        3
+      ],
+      "4061": [
+        15,
+        2
+      ],
+      "3978": [
+        6,
+        3
+      ],
+      "3977": [
+        12,
+        3
+      ],
+      "3984": [
+        15,
+        3
+      ],
+      "3997": [
+        8,
+        3
+      ],
+      "3975": [
+        10,
+        3
+      ],
+      "3991": [
+        8,
+        3
+      ],
+      "4008": [
+        10,
+        3
+      ],
+      "4029": [
+        10,
+        1
+      ],
+      "4041": [
+        30,
+        5
+      ],
+      "4017": [
+        40,
+        5
+      ],
+      "3986": [
+        40,
+        5
+      ],
+      "3988": [
+        10,
+        2
+      ],
+      "3987": [
+        10,
+        2
+      ],
+      "3989": [
+        10,
+        2
+      ],
+      "3993": [
+        12,
+        3
+      ],
+      "3992": [
+        12,
+        3
+      ],
+      "4036": [
+        10,
+        2
+      ],
+      "4003": [
+        15,
+        3
+      ],
+      "3990": [
+        120,
+        20
+      ],
+      "4044": [
+        6,
+        1
+      ],
+      "3994": [
+        60,
+        20
+      ],
+      "3994-B": [
+        150,
+        50
+      ],
+      "4042": [
+        10,
+        2
+      ],
+      "4011": [
+        7,
+        1
+      ],
+      "4079": [
+        12,
+        2
+      ],
+      "4010": [
+        6,
+        1
+      ],
+      "3985": [
+        12,
+        2
+      ],
+      "4063": [
+        7,
+        3
+      ],
+      "4064": [
+        7,
+        3
+      ],
+      "4062": [
+        7,
+        3
+      ],
+      "4002": [
+        70,
+        10
+      ],
+      "4052": [
+        6,
+        1
+      ],
+      "4001": [
+        20,
+        6
+      ],
+      "3995": [
+        40,
+        10
+      ],
+      "3999": [
+        20,
+        5
+      ],
+      "4028": [
+        10,
+        2
+      ],
+      "4005": [
+        12,
+        3
+      ],
+      "3998": [
+        20,
+        5
+      ],
+      "4000": [
+        30,
+        6
+      ],
+      "4060": [
+        25,
+        3
+      ],
+      "4057": [
+        10,
+        3
+      ],
+      "4054": [
+        5,
+        2
+      ],
+      "4055": [
+        10,
+        2
+      ],
+      "4053": [
+        5,
+        2
+      ],
+      "4056": [
+        10,
+        3
+      ],
+      "4058": [
+        30,
+        5
+      ],
+      "4022": [
+        15,
+        3
+      ],
+      "4023": [
+        15,
+        3
+      ],
+      "4024": [
+        20,
+        5
+      ],
+      "4026": [
+        15,
+        2
+      ],
+      "4027": [
+        15,
+        3
+      ],
+      "4021": [
+        15,
+        3
+      ],
+      "4034": [
+        15,
+        5
+      ],
+      "4030": [
+        15,
+        3
+      ],
+      "4032": [
+        30,
+        3
+      ],
+      "4033": [
+        15,
+        5
+      ],
+      "4031": [
+        15,
+        3
+      ],
+      "4078": [
+        30,
+        5
+      ],
+      "4074": [
+        120,
+        10
+      ],
+      "4075": [
+        20,
+        5
+      ],
+      "4076": [
+        20,
+        5
+      ],
+      "4077": [
+        20,
+        5
+      ],
+      "3970": [
+        12,
+        2
+      ],
+      "4025": [
+        120,
+        10
+      ],
+      "3972": [
+        12,
+        2
+      ],
+      "4067": [
+        12,
+        1
+      ],
+      "4072": [
+        10,
+        2
+      ],
+      "4070": [
+        10,
+        2
+      ],
+      "4069": [
+        10,
+        2
+      ],
+      "4050": [
+        5,
+        1
+      ],
+      "4073": [
+        20,
+        3
+      ],
+      "4049": [
+        5,
+        1
+      ],
+      "4047": [
+        5,
+        1
+      ],
+      "4068": [
+        10,
+        2
+      ],
+      "4048": [
+        5,
+        1
+      ],
+      "4046": [
+        5,
+        1
+      ],
+      "4071": [
+        10,
+        2
       ]
     }
   },
